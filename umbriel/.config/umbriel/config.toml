@@ -2,7 +2,7 @@
 # Includes (Cores dinâmicas do Noctalia e rotação automática)
 # ==============================================================================
 [include.optional]
-files = ["~/.config/umbriel/noctalia.toml", "~/.config/umbriel/rotation.toml"]
+files = ["~/.config/umbriel/rotation.toml", "noctalia.toml"]
 
 # ==============================================================================
 # General
@@ -10,7 +10,7 @@ files = ["~/.config/umbriel/noctalia.toml", "~/.config/umbriel/rotation.toml"]
 [general]
 mod_key = "Alt"
 autostart = [
-    "qs -c noctalia-shell",
+    "noctalia",
     "~/.config/umbriel/iio-umbriel.sh eDP-1",
 ]
 xwayland = true
@@ -37,10 +37,10 @@ follows_mouse = true
 follows_mouse_max_scroll = 20.0
 
 # ==============================================================================
-# Layout (Scrolling / Carrossel similar ao Niri)
+# Layout (scrolling / dwindle / master / stacking)
 # ==============================================================================
 [layout]
-mode = "scrolling"
+mode = "dwindle"
 gap = 6
 extent_presets = [0.3, 0.5, 0.65, 0.7]
 
@@ -83,19 +83,17 @@ position = [1536, 0]
 # ==============================================================================
 # Workspaces Fixos
 # ==============================================================================
-[[workspace]]
-name = "a"
-output = "eDP-1"
-
-[[workspace]]
-name = "chat"
-output = "eDP-1"
+#[[workspace]]
+#name = "1"
+#output = "eDP-1"
 
 # ==============================================================================
 # Regras de Janelas
 # ==============================================================================
 [[window_rule]]
 blur = true
+default_floating_size = { width = 0.85, height = 0.85 }
+default_position = { x = 0, y = 0, anchor = "center" }
 
 [[window_rule]]
 match.app_id = "^dev[.]noctalia[.]Noctalia$"
@@ -108,7 +106,9 @@ default_scrolling_extent = 0.3333
 
 [[window_rule]]
 match.app_id = "^ferdium$"
-default_workspace = "chat"
+default_scratchpad = "default"
+default_floating_size = { width = 0.85, height = 0.85 }
+default_position = { x = 0, y = 0, anchor = "center" }
 default_scrolling_extent = 1.0
 
 [[window_rule]]
@@ -126,19 +126,33 @@ match.title = "^Friends List$"
 default_floating = true
 
 # ==============================================================================
+# Scratchpad
+# ==============================================================================
+[animation.scratchpad]
+blur = true
+dim = 0.4
+
+
+# ==============================================================================
 # Atalhos de Teclado (Keybinds)
 # ==============================================================================
 [keybinds]
 # Aplicativos e Menu Noctalia
 "Mod+Shift+D" = { action = "spawn fuzzel" }
-"Mod+D" = { action = "spawn qs -c noctalia-shell ipc call launcher toggle" }
-"Super+L" = { action = "spawn qs -c noctalia-shell ipc call lockScreen lock" }
-"Mod+Shift+Q" = { action = "spawn qs -c noctalia-shell ipc call sessionMenu toggle" }
-"Super+V" = { action = "spawn qs -c noctalia-shell ipc call launcher clipboard" }
+"Mod+D" = { action = "spawn noctalia msg panel-toggle launcher" }
+"Super+L" = { action = "spawn noctalia msg session lock" }
+"Mod+Shift+Q" = { action = "spawn noctalia msg panel-toggle session" }
+"Super+V" = { action = "spawn noctalia msg panel-toggle clipboard" }
 "Super+E" = { action = "spawn nautilus" }
 "Super+W" = { action = "spawn flatpak run com.brave.Browser" }
 "Super+O" = { action = "spawn flatpak run md.obsidian.Obsidian" }
 "Super+T" = { action = "spawn alacritty" }
+
+# Captura de Tela (Screenshots via Noctalia 5)
+"Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Ctrl+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+"Alt+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
+"Super+Shift+S" = { action = "spawn noctalia msg screenshot-region --annotate", repeat = false }
 
 # Controle de Mídia e Áudio
 "XF86AudioRaiseVolume" = { action = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1+ -l 1.0", allow_when_locked = true }
@@ -258,4 +272,8 @@ default_floating = true
 "Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
 "Mod+Space" = "scratchpad-toggle"
 "Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
-"Mod+Tab" = "scratchpad-focus-next"
+"Super+Tab" = "scratchpad-window-show-next"
+"Super+Shift+Tab" = "scratchpad-window-show-previous"
+
+# Window Switcher (Noctalia 5)
+"Mod+Tab" = { action = "spawn noctalia msg window-switcher hold", repeat = false }

@@ -1,7 +1,196 @@
+# ==============================================================================
+# Noctalia v5 Configuration
+# Migrado do Noctalia v4 (settings.json)
+# ==============================================================================
+
+[bar]
+order = [ "default" ]
+
+    [bar.default]
+    enabled = true
+    position = "bottom"
+    layer = "top"
+    background_opacity = 0.93
+    capsule = true
+    capsule_opacity = 1.0
+    compositor_blur = true
+    concave_edge_corners = true
+    margin_edge = 4
+    margin_ends = 4
+    margin_opposite_edge = 0
+    padding = 8
+    radius = 12
+    radius_bottom_left = 12
+    radius_bottom_right = 12
+    radius_top_left = 12
+    radius_top_right = 12
+    reserve_space = true
+    shadow = true
+    show_on_workspace_switch = true
+    show_tooltip = true
+    widget_spacing = 6
+    start = [
+        "battery",
+        "cpu",
+        "ram",
+        "temp",
+        "active_window",
+        "media",
+    ]
+    center = [
+        "launcher",
+        "workspaces",
+    ]
+    end = [
+        "tray",
+        "notifications",
+        "volume",
+        "brightness",
+        "network",
+        "clock",
+        "control-center",
+    ]
+
 [brightness]
-# Força o Noctalia a controlar todas as telas conectadas simultaneamente ao mover o slider principal
-method = "all" 
+# Controla todas as telas conectadas simultaneamente e habilita suporte DDC/CI (ddcutil)
+sync_all_monitors = true
+enable_ddcutil = true
+minimum_brightness = 1.0
 
-# Garante que o ddcutil seja usado nas telas externas compatíveis
-backend = "auto"
+[dock]
+enabled = true
+position = "left"
+auto_hide = true
+background_opacity = 1.0
+inactive_opacity = 0.8
+launcher_icon = "grid-dots"
+launcher_position = "end"
+reserve_space = false
+shadow = true
+show_dots = true
+show_running = true
+pinned = [
+    "Alacritty",
+    "org.ferdium.Ferdium",
+    "com.brave.Browser",
+    "com.google.Chrome",
+]
 
+[location]
+address = "Campo Grande"
+auto_locate = false
+custom_schedule = true
+sunrise = "06:30"
+sunset = "18:30"
+
+[weather]
+enabled = true
+effects = true
+unit = "metric"
+refresh_minutes = 30
+
+[nightlight]
+enabled = true
+force = false
+temperature_day = 6500
+temperature_night = 4000
+
+[notification]
+background_opacity = 1.0
+layer = "overlay"
+position = "top_right"
+keep_dismissed_in_history = true
+
+[osd]
+enabled = true
+background_opacity = 1.0
+hide_delay_ms = 2000
+position = "bottom_right"
+
+[shell]
+avatar_path = "/home/diogo/.face"
+clipboard_enabled = true
+clipboard_auto_paste = "auto"
+
+    [shell.animation]
+    enabled = true
+    speed = 1.0
+
+    [shell.launcher]
+    app_grid = true
+    categories = true
+    sort_by_usage = true
+    pinned = [
+        "org.gnome.Nautilus",
+        "com.brave.Browser",
+        "org.ferdium.Ferdium",
+        "Alacritty",
+        "com.ranfdev.DistroShelf",
+        "org.gnome.Connections",
+        "io.github.totoshko88.RustConn",
+        "com.collaboraoffice.Office",
+        "com.google.Chrome",
+        "it.mijorus.gearlever",
+        "md.obsidian.Obsidian",
+        "me.kozec.syncthingtk",
+        "winboat",
+        "io.beekeeperstudio.Studio",
+        "LinuxToys",
+        "org.kde.kdenlive",
+        "solaar",
+        "org.gnome.Software",
+        "org.gnome.Mahjongg",
+    ]
+
+    [shell.screen_corners]
+    enabled = true
+
+    [shell.screenshot]
+    directory = "/home/diogo/Pictures/Screenshots"
+    copy_to_clipboard = true
+    save_to_file = true
+
+    [shell.window_switcher]
+    style = "carousel"
+    mru = true
+    show_all_outputs = true
+    current_workspace_only = false
+    show_app_icon = true
+    show_caption = true
+    show_count = true
+
+[theme]
+mode = "dark"
+source = "builtin"
+builtin = "Rosé Pine"
+sync_color_scheme = true
+
+    [theme.templates]
+    enable_builtin_templates = true
+    enable_community_templates = true
+    builtin_ids = [
+        "qt",
+        "niri",
+        "umbriel",
+    ]
+
+[wallpaper]
+enabled = true
+directory = "/home/diogo/Pictures/Wallpapers"
+fill_mode = "crop"
+fill_color = "#000000"
+transition = [
+    "disc",
+    "stripes",
+    "wipe",
+    "pixel",
+    "honeycomb",
+    "fade",
+]
+transition_duration = 1500.0
+
+    [wallpaper.automation]
+    enabled = true
+    interval_seconds = 900
+    order = "random"
+    recursive = false

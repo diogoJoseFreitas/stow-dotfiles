@@ -462,11 +462,12 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+Shift+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
-    Mod+D hotkey-overlay-title="Run an Application: Noctalia" { spawn-sh "qs -c noctalia-shell ipc call launcher toggle"; }
+    Mod+D hotkey-overlay-title="Run an Application: Noctalia" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
     //Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
-    Super+L hotkey-overlay-title="Lock the Screen" { spawn-sh "qs -c noctalia-shell ipc call lockScreen lock"; }
-    Mod+Shift+Q hotkey-overlay-title="Open Noctalia Session Menu" {spawn-sh "qs -c noctalia-shell ipc call sessionMenu toggle";}
-    Super+V hotkey-overlay-title="Open Clipboard History" {spawn-sh "qs -c noctalia-shell ipc call launcher clipboard";}
+    Super+L hotkey-overlay-title="Lock the Screen" { spawn "noctalia" "msg" "session" "lock"; }
+    Mod+Shift+Q hotkey-overlay-title="Open Noctalia Session Menu" { spawn "noctalia" "msg" "panel-toggle" "session"; }
+    Super+V hotkey-overlay-title="Open Clipboard History" { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
+    Alt+Tab hotkey-overlay-title="Window Switcher: Noctalia" { spawn "noctalia" "msg" "window-switcher" "hold"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.
@@ -716,7 +717,7 @@ binds {
     Super+O { spawn "flatpak" "run" "md.obsidian.Obsidian"; }
     Super+T hotkey-overlay-title="Open a Terminal: alacritty" { spawn "alacritty"; }
 }
-spawn-at-startup "qs" "-c" "noctalia-shell"
+spawn-at-startup "noctalia"
 //spawn-at-startup "noctalia-shell"
 
 
