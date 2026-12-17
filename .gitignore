@@ -1,6 +1,7 @@
 nvim/**/.repro/
 /nvim.old/.config/nvim
 /nvim/.config/nvim/lazy-lock.json
+/nvim/.config/nvim/lua/matugen.lua
 *.old
 /noctalia/.config/noctalia/plugins/network-manager-vpn
 /noctalia/.config/noctalia/plugins

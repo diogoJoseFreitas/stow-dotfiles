@@ -1,7 +1,8 @@
 -- Plugin que auxilia na persistência de temas
+-- Carregado sob demanda (:Themery) para não sobrescrever o tema do Noctalia (matugen) na inicialização
 return {
   "zaldih/themery.nvim",
-  lazy = false,
+  cmd = "Themery",
   config = function()
     require("themery").setup({
       -- add the config here
