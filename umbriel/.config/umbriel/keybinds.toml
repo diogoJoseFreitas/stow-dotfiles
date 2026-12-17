@@ -10,10 +10,10 @@
 "Super+E" = { action = "spawn luciole" }
 "Super+W" = { action = "spawn flatpak run com.brave.Browser" }
 "Super+O" = { action = "spawn flatpak run md.obsidian.Obsidian" }
-"Super+T" = { action = "spawn kitty" }
-"Mod+E" = { action = "spawn kitty -e yazi ~/Downloads/" }
-"Mod+T" = { action = "spawn kitty -e nvim" }
-"Mod+Shift+T" = { action = "spawn kitty -e nvim ~/.config/nvim/" }
+"Super+T" = { action = "spawn kitty -1" }
+"Mod+E" = { action = "spawn kitty -1 --instance-group=noconfirm -o confirm_os_window_close=0 -e yazi ~/Downloads/" }
+"Mod+T" = { action = "spawn kitty -1 --instance-group=noconfirm -o confirm_os_window_close=0 -e nvim" }
+"Mod+Shift+T" = { action = "spawn kitty -1 --instance-group=noconfirm -o confirm_os_window_close=0 -e nvim ~/.config/nvim/" }
 "Super+I" = { action = "spawn noctalia msg settings-toggle" }
 "Super+N" = { action = "spawn noctalia msg panel-toggle control-center notifications" }
 
