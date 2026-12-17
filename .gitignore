@@ -5,3 +5,5 @@ nvim/**/.repro/
 *.old
 /noctalia/.config/noctalia/plugins/network-manager-vpn
 /noctalia/.config/noctalia/plugins
+/kitty/.config/kitty/themes/noctalia.conf
+/umbriel/.config/umbriel/noctalia.toml
