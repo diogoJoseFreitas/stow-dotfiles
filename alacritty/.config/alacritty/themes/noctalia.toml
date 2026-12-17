@@ -1,68 +1,68 @@
 [colors.primary]
 background = '#000000'
-foreground = '#e0def4'
+foreground = '#e4e2e3'
 
 [colors.cursor]
 text = '#000000'
-cursor = '#e0def4'
+cursor = '#e4e2e3'
 
 [colors.vi_mode_cursor]
 text = '#000000'
-cursor = '#ebbcba'
+cursor = '#bdc6de'
 
 [colors.search.matches]
-foreground = '#141228'
-background = '#31748f'
+foreground = '#373a3e'
+background = '#dbbed3'
 
 [colors.search.focused_match]
-foreground = '#141228'
-background = '#ebbcba'
+foreground = '#373a3e'
+background = '#bdc6de'
 
 [colors.footer_bar]
-foreground = '#141228'
-background = '#e4e3e8'
+foreground = '#373a3e'
+background = '#e4e2e3'
 
 [colors.hints.start]
-foreground = '#141228'
-background = '#9ccfd8'
+foreground = '#373a3e'
+background = '#c4c6d0'
 
 [colors.hints.end]
-foreground = '#141228'
-background = '#9ccfd8'
+foreground = '#373a3e'
+background = '#c4c6d0'
 
 [colors.selection]
-text = '#e0def4'
-background = '#403d52'
+text = '#c6c6cd'
+background = '#45474c'
 
 
 [colors.normal]
-black   = '#26233a'
-red     = '#eb6f92'
-green   = '#31748f'
-yellow  = '#f6c177'
-blue    = '#9ccfd8'
-magenta = '#c4a7e7'
-cyan    = '#ebbcba'
-white   = '#e0def4'
+black   = '#45474c'
+red     = '#ffb4ab'
+green   = '#bdc6de'
+yellow  = '#c4c6d0'
+blue    = '#dbbed3'
+magenta = '#bdc6de'
+cyan    = '#c4c6d0'
+white   = '#e4e2e3'
 
 
 [colors.bright]
-black   = '#6e6a86'
-red     = '#eb6f92'
-green   = '#31748f'
-yellow  = '#f6c177'
-blue    = '#9ccfd8'
-magenta = '#c4a7e7'
-cyan    = '#ebbcba'
-white   = '#e0def4'
+black   = '#8f9097'
+red     = '#ffb4ab'
+green   = '#bdc6de'
+yellow  = '#c4c6d0'
+blue    = '#dbbed3'
+magenta = '#bdc6de'
+cyan    = '#c4c6d0'
+white   = '#e4e2e3'
 
 
 [colors.dim]
-black   = '#26233a'
-red     = '#eb6f92'
-green   = '#31748f'
-yellow  = '#f6c177'
-blue    = '#9ccfd8'
-magenta = '#c4a7e7'
-cyan    = '#ebbcba'
-white   = '#e0def4'
+black   = '#45474c'
+red     = '#ffb4ab'
+green   = '#bdc6de'
+yellow  = '#c4c6d0'
+blue    = '#dbbed3'
+magenta = '#bdc6de'
+cyan    = '#c4c6d0'
+white   = '#e4e2e3'

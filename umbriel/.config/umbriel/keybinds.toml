@@ -8,10 +8,15 @@
 "Super+L" = { action = "spawn noctalia msg session lock" }
 "Mod+Shift+Q" = { action = "spawn noctalia msg panel-toggle session" }
 "Super+V" = { action = "spawn noctalia msg panel-toggle clipboard" }
-"Super+E" = { action = "spawn nautilus" }
+"Super+E" = { action = "spawn luciole" }
 "Super+W" = { action = "spawn flatpak run com.brave.Browser" }
 "Super+O" = { action = "spawn flatpak run md.obsidian.Obsidian" }
 "Super+T" = { action = "spawn alacritty" }
+"Mod+E" = { action = "spawn alacritty -e yazi ~/Downloads/" }
+"Mod+T" = { action = "spawn alacritty -e nvim" }
+"Mod+Shift+T" = { action = "spawn alacritty -e nvim ~/.config/nvim/" }
+"Super+I" = { action = "spawn noctalia msg settings-toggle" }
+"Super+N" = { action = "spawn noctalia msg panel-toggle control-center notifications" }
 
 # Captura de Tela (Screenshots via Noctalia 5)
 "Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
@@ -32,24 +37,24 @@
 "XF86MonBrightnessDown" = { action = "spawn brightnessctl --class=backlight set 10%-", allow_when_locked = true }
 
 # Foco de Janelas e Colunas
-"Mod+Left" = "window-focus-left"
-"Mod+Right" = "window-focus-right"
-"Mod+Down" = "window-focus-down"
-"Mod+Up" = "window-focus-up"
-"Mod+H" = "window-focus-left"
-"Mod+L" = "window-focus-right"
-"Mod+J" = "window-focus-down"
-"Mod+K" = "window-focus-up"
+"Mod+Left" = "window-focus-or-output-left"
+"Mod+Right" = "window-focus-or-output-right"
+"Mod+Down" = "window-focus-or-output-down"
+"Mod+Up" = "window-focus-or-output-up"
+"Mod+H" = "window-focus-or-output-left"
+"Mod+L" = "window-focus-or-output-right"
+"Mod+J" = "window-focus-or-output-down"
+"Mod+K" = "window-focus-or-output-up"
 
 # Mover Janelas e Colunas
-"Mod+Shift+Left" = "column-move-left"
-"Mod+Shift+Right" = "column-move-right"
-"Mod+Shift+Down" = "window-move-down"
-"Mod+Shift+Up" = "window-move-up"
-"Mod+Shift+H" = "column-move-left"
-"Mod+Shift+L" = "column-move-right"
-"Mod+Shift+J" = "window-move-down"
-"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+Left" = "window-move-or-output-left"
+"Mod+Shift+Right" = "window-move-or-output-right"
+"Mod+Shift+Down" = "window-move-or-output-down"
+"Mod+Shift+Up" = "window-move-or-output-up"
+"Mod+Shift+H" = "window-move-or-output-left"
+"Mod+Shift+L" = "window-move-or-output-right"
+"Mod+Shift+J" = "window-move-or-output-down"
+"Mod+Shift+K" = "window-move-or-output-up"
 
 # Foco entre Monitores
 "Mod+Ctrl+Left" = "output-focus-left"

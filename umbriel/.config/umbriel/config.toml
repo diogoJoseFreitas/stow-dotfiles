@@ -4,8 +4,8 @@
 [include.optional]
 files = [
 "~/.config/umbriel/rotation.toml",
+"keybinds.toml",
 "noctalia.toml",
-"keybinds.toml"
 ]
 
 # ==============================================================================
@@ -37,7 +37,7 @@ map_to_output = "eDP-1"
 map_to_output = "eDP-1"
 
 [input.focus]
-follows_mouse = true
+follows_mouse = "always"
 follows_mouse_max_scroll = 20.0
 
 # ==============================================================================
