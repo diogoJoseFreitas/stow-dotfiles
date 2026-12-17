@@ -42,7 +42,7 @@ map_to_output = "eDP-1"
 map_to_output = "eDP-1"
 
 [input.focus]
-follows_mouse = "always"
+follows_mouse = "sloppy"
 follows_mouse_max_scroll = 20.0
 
 # ==============================================================================
