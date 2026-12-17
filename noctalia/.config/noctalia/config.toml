@@ -172,6 +172,7 @@ sync_color_scheme = true
         "qt",
         "niri",
         "umbriel",
+        "kitty",
     ]
 
 [wallpaper]
