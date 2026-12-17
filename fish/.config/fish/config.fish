@@ -12,3 +12,4 @@ set -g -x VISUAL bat
 set -gx PATH "/home/diogo/.local/bin" $PATH
 
 set -g fish_greeting
+eval (/home/linuxbrew/.linuxbrew/bin/brew shellenv fish)
