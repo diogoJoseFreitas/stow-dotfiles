@@ -23,6 +23,8 @@ xwayland = true
 # Input
 # ==============================================================================
 [input.keyboard]
+layout = "us"
+variant = "intl"
 numlock_toggle = true
 
 [input.touchpad]
