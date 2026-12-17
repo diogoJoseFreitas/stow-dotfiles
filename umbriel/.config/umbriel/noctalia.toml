@@ -1,44 +1,4 @@
 [colors]
-<<<<<<< Updated upstream
-background = "#131315FF"
-text_primary = "#e4e2e3FF"
-text_muted = "#c6c6cdFF"
-accent_primary = "#bdc6deFF"
-accent_secondary = "#c4c6d0FF"
-warning = "#dbbed3FF"
-error = "#ffb4abFF"
-insert_hint = "#dbbed380"
-backdrop = "#373a3eFF"
-
-[colors.border]
-focused = "#bdc6deFF"
-unfocused = "#373a3eFF"
-outer = "#000000FF"
-
-[colors.overview]
-background_tint = "#00000088"
-badge = "#bdc6deFF"
-workspace_background = "#000000FF"
-
-[colors.tab_bar]
-background = "#131315FF"
-text = "#c6c6cdFF"
-active = "#bdc6deFF"
-active_text = "#273042FF"
-active_unfocused = "#373a3eFF"
-active_unfocused_text = "#e4e2e3FF"
-urgent = "#ffb4abFF"
-urgent_text = "#690005FF"
-
-[colors.title_bar]
-background = "#131315FF"
-background_unfocused = "#000000FF"
-text = "#e4e2e3FF"
-text_unfocused = "#c6c6cdFF"
-close = "#ffb4abFF"
-maximize = "#bdc6deFF"
-minimize = "#c4c6d0FF"
-=======
 background = "#26233aFF"
 text_primary = "#e0def4FF"
 text_muted = "#908caaFF"
@@ -83,9 +43,8 @@ maximize_glyph_hover = "#191724FF"
 minimize = "#9ccfd8FF"
 minimize_glyph = "#191724FF"
 minimize_glyph_hover = "#191724FF"
->>>>>>> Stashed changes
 
 [[window_rule]]
 match.is_scratchpad = true
-border_color_focused = "#dbbed3FF"
-border_color_unfocused = "#3d2a3aFF"
+border_color_focused = "#31748fFF"
+border_color_unfocused = "#203244FF"

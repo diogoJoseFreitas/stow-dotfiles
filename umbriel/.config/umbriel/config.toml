@@ -15,7 +15,7 @@ files = [
 mod_key = "Alt"
 autostart = [
     "noctalia",
-    "~/.config/umbriel/iio-umbriel.sh eDP-1",
+    "flatpak run com.brave.Browser --app=https://web.whatsapp.com"
 ]
 xwayland = true
 
@@ -109,7 +109,7 @@ match.app_id = "^org[.]gnome[.]Calculator$"
 default_scrolling_extent = 0.3333
 
 [[window_rule]]
-match.app_id = "^ferdium$"
+match.app_id = "^brave-web\\.whatsapp\\.com__-Default$"
 default_scratchpad = "default"
 default_floating_size = { width = 0.85, height = 0.85 }
 default_position = { x = 0, y = 0, anchor = "center" }

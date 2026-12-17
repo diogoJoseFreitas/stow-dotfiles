@@ -3,7 +3,6 @@
 # ==============================================================================
 [keybinds]
 # Aplicativos e Menu Noctalia
-"Mod+Shift+D" = { action = "spawn fuzzel" }
 "Mod+D" = { action = "spawn noctalia msg panel-toggle launcher" }
 "Super+L" = { action = "spawn noctalia msg session lock" }
 "Mod+Shift+Q" = { action = "spawn noctalia msg panel-toggle session" }
@@ -11,10 +10,10 @@
 "Super+E" = { action = "spawn luciole" }
 "Super+W" = { action = "spawn flatpak run com.brave.Browser" }
 "Super+O" = { action = "spawn flatpak run md.obsidian.Obsidian" }
-"Super+T" = { action = "spawn alacritty" }
-"Mod+E" = { action = "spawn alacritty -e yazi ~/Downloads/" }
-"Mod+T" = { action = "spawn alacritty -e nvim" }
-"Mod+Shift+T" = { action = "spawn alacritty -e nvim ~/.config/nvim/" }
+"Super+T" = { action = "spawn kitty" }
+"Mod+E" = { action = "spawn kitty -e yazi ~/Downloads/" }
+"Mod+T" = { action = "spawn kitty -e nvim" }
+"Mod+Shift+T" = { action = "spawn kitty -e nvim ~/.config/nvim/" }
 "Super+I" = { action = "spawn noctalia msg settings-toggle" }
 "Super+N" = { action = "spawn noctalia msg panel-toggle control-center notifications" }
 
