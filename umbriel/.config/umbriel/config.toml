@@ -120,6 +120,12 @@ default_floating_size = { width = 0.55, height = 0.50 }
 default_position = { x = 0, y = 0, anchor = "center" }
 
 [[window_rule]]
+match.app_id = "^[Tt]imeshift(-gtk)?$"
+default_floating = true
+default_floating_size = { width = 0.55, height = 0.65 }
+default_position = { x = 0, y = 0, anchor = "center" }
+
+[[window_rule]]
 match.app_id = "^org[.]gnome[.]Calculator$"
 default_scrolling_extent = 0.3333
 
