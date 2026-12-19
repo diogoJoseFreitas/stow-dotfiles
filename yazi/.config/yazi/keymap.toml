@@ -5,7 +5,7 @@ desc = "Go to Documents"
 
 [[mgr.prepend_keymap]]
 on   = [ "g", "o" ]
-run  = "cd ~/Documents/obsidian-notes/"
+run  = "cd ~/Obsidian/"
 desc = "Go to Obsidian"
 
 [[mgr.prepend_keymap]]
