@@ -14,6 +14,8 @@
 "Mod+E" = { action = "spawn kitty -1 --instance-group=noconfirm -o confirm_os_window_close=0 -e yazi ~/Downloads/" }
 "Mod+T" = { action = "spawn kitty -1 --instance-group=noconfirm -o confirm_os_window_close=0 -e nvim" }
 "Mod+Shift+T" = { action = "spawn kitty -1 --instance-group=noconfirm -o confirm_os_window_close=0 -e nvim ~/.config/nvim/" }
+"Super+G" = { action = "spawn kitty -1 --instance-group=agy --class=agy-float -o confirm_os_window_close=0 -e ~/.local/bin/agy", repeat = false }
+"Super+Shift+G" = { action = "spawn kitty -1 --instance-group=agy --class=agy-float -o confirm_os_window_close=0 -e ~/.local/bin/agy -c", repeat = false }
 "Super+I" = { action = "spawn noctalia msg settings-toggle" }
 "Super+N" = { action = "spawn noctalia msg panel-toggle control-center notifications" }
 
